@@ -1,0 +1,16 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Files</title></head>
+<body>
+  <h2>Uploaded Files</h2>
+  <ul>
+    <% files.forEach(f => { %>
+      <li>
+        <a href="/uploads/<%= encodeURIComponent(f.filename) %>" target="_blank"><%= f.filename %></a>
+        — uploaded at <%= f.uploaded_at %>
+      </li>
+    <% }) %>
+  </ul>
+  <p><a href="/">Go back</a></p>
+</body>
+</html>

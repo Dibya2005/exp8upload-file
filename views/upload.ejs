@@ -1,0 +1,12 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Upload</title></head>
+<body>
+  <h2>Upload File (images only, max 2MB)</h2>
+  <form action="/upload" method="POST" enctype="multipart/form-data">
+    <input type="file" name="file" accept="image/*" required>
+    <button type="submit">Upload</button>
+  </form>
+  <p><a href="/files">View uploaded files</a></p>
+</body>
+</html>
